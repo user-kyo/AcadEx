@@ -1,0 +1,870 @@
+{
+  "CS-Y1-S1": [
+    {
+      "SubjectCode": "ENG101",
+      "SubjectName": "English Enrichment Course",
+      "Units": 0,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 101",
+      "SubjectName": "Purposive Communication",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 102",
+      "SubjectName": "Readings in Philippine History",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 103",
+      "SubjectName": "Mathematic in the Modern World",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 104",
+      "SubjectName": "Art Appreciation",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C101",
+      "SubjectName": "Introduction to Computing",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C102A",
+      "SubjectName": "Fundamentals of Programming",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "NSTP 111",
+      "SubjectName": "National Service Training Program",
+      "Units": 0,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 115",
+      "SubjectName": "PathFit 1",
+      "Units": 2,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y1-S2": [
+    {
+      "SubjectCode": "GE 105",
+      "SubjectName": "Understanding the Self",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 106",
+      "SubjectName": "Ethics",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 2",
+      "SubjectName": "Entrepreneurial Mind",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C103B",
+      "SubjectName": "Intermediate Programming",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P101",
+      "SubjectName": "Discrete Structures 1",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "NSTP 112",
+      "SubjectName": "NSTP2 - CWTS",
+      "Units": 0,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 116",
+      "SubjectName": "PathFit 2",
+      "Units": 2,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y2-S1": [
+    {
+      "SubjectCode": "GE 107",
+      "SubjectName": "Contemporary World",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 108",
+      "SubjectName": "Science, Technology and Society",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 3",
+      "SubjectName": "Great Books",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C104",
+      "SubjectName": "Data Structures and Algorithms",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE ELEC 5",
+      "SubjectName": "Object Oriented Programming",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P123",
+      "SubjectName": "Discrete Structures 2",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ACCTG 111",
+      "SubjectName": "Fundamentals of Accounting",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 117",
+      "SubjectName": "PathFit - Dance",
+      "Units": 2,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y2-S2": [
+    {
+      "SubjectCode": "GE 109",
+      "SubjectName": "Life and Works of Rizal",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "SOCSC 111",
+      "SubjectName": "Professional Development",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C105",
+      "SubjectName": "Information Management",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P124",
+      "SubjectName": "Algorithms and Complexity",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "MATH 221",
+      "SubjectName": "Statistics and Probabilities",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 118",
+      "SubjectName": "PathFit4 - Sports",
+      "Units": 2,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y3-S1": [
+    {
+      "SubjectCode": "ITE C106",
+      "SubjectName": "Application and Development and Emerging Technologies",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P113",
+      "SubjectName": "Information Assurance and Security",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P125",
+      "SubjectName": "Automata Theory and Formal Languages",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P126",
+      "SubjectName": "Architecture and Organization",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "CS ELEC 1",
+      "SubjectName": "Graphics and Visual Computing",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "FL 111",
+      "SubjectName": "Foreign Language 1",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y3-S2": [
+    {
+      "SubjectCode": "ITE P105",
+      "SubjectName": "Social Issues and Professional Practice",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P113B",
+      "SubjectName": "Information Assurance and Security 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P127",
+      "SubjectName": "Programming Languages",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P128",
+      "SubjectName": "Software Engineering 1",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "CS ELEC 2",
+      "SubjectName": "Computational Science",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "RES 311",
+      "SubjectName": "Methods of Research in Computing",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "FL 112",
+      "SubjectName": "Foreign Language 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y3-S": [
+    {
+      "SubjectCode": "ITE P117",
+      "SubjectName": "Practicum",
+      "Units": 3,
+      "Semester": "Summer",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y4-S1": [
+    {
+      "SubjectCode": "P104",
+      "SubjectName": "Human Computer Interaction",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "P132",
+      "SubjectName": "Software Engineering 2",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P130",
+      "SubjectName": "CS Thesis Writing 1",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P305",
+      "SubjectName": "Operating Systems",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "CS ELEC 3",
+      "SubjectName": "Intelligent Systems",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 1",
+      "SubjectName": "Living in the IT Era",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "CS-Y4-S2": [
+    {
+      "SubjectCode": "ITE P131",
+      "SubjectName": "CS Thesis Writing 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P129",
+      "SubjectName": "Networks and Communications",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y1-S1": [
+    {
+      "SubjectCode": "ENG 101",
+      "SubjectName": "English Enrichment Course",
+      "Units": 0,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 101",
+      "SubjectName": "Purposive Communication",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 102",
+      "SubjectName": "Readings in Philippine History",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 103",
+      "SubjectName": "Mathematics in the Modern World",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 104",
+      "SubjectName": "Art Appreciation",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C101",
+      "SubjectName": "Introduction to Computing",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C102A",
+      "SubjectName": "Fundamentals of Programming",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "NSTP 111",
+      "SubjectName": "National Service Training Program",
+      "Units": 0,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 115",
+      "SubjectName": "PathFit 1",
+      "Units": 2,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y1-S2": [
+    {
+      "SubjectCode": "GE 105",
+      "SubjectName": "Understanding the Self",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 106",
+      "SubjectName": "Ethics",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 2",
+      "SubjectName": "Entrepreneurial Mind",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C103B",
+      "SubjectName": "Intermediate Programming",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P119",
+      "SubjectName": "Discrete Mathematics",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "NSTP 112",
+      "SubjectName": "National Service Training Program",
+      "Units": 0,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 116",
+      "SubjectName": "PathFit 2",
+      "Units": 2,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y2-S1": [
+    {
+      "SubjectCode": "GE 107",
+      "SubjectName": "The Contemporary World",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE 108",
+      "SubjectName": "Science, Technology and Society",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 3",
+      "SubjectName": "Great Books",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C104",
+      "SubjectName": "Data Structures and Algorithms",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE ELEC 5",
+      "SubjectName": "Object Oriented Programming",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P103",
+      "SubjectName": "Platform Technologies",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ACCTG 111",
+      "SubjectName": "Fundamentals of Accounting",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 117",
+      "SubjectName": "PathFit 3 - Dance",
+      "Units": 2,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y2-S2": [
+    {
+      "SubjectCode": "GE 109",
+      "SubjectName": "Life and Works of Rizal",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "SOCSC 111",
+      "SubjectName": "Professional Development",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE C105",
+      "SubjectName": "Information Management",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P120",
+      "SubjectName": "Quantitative Methods",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P121",
+      "SubjectName": "Networking 1",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P106",
+      "SubjectName": "Integrative Programming and Technologies 1",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "MATH 221",
+      "SubjectName": "Statistics and Probabilities",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "PE 118",
+      "SubjectName": "PathFit 4 - Sports",
+      "Units": 2,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y3-S1": [
+    {
+      "SubjectCode": "ITE C106",
+      "SubjectName": "Application Development and Emerging Technologies",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P113",
+      "SubjectName": "Information Assurance and Security 1",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P112",
+      "SubjectName": "Networking 2",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P110",
+      "SubjectName": "Systems Integration and Architecture",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "FL 111",
+      "SubjectName": "Foreign Language 1",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y3-S2": [
+    {
+      "SubjectCode": "ITE P105",
+      "SubjectName": "Social Issues and Professional Practice",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P121",
+      "SubjectName": "Advanced Database Systems",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE ELEC 6",
+      "SubjectName": "Integrative Programming and Technologies 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "RES 311",
+      "SubjectName": "Methods of Research in Computing",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "FL 112",
+      "SubjectName": "Foreign Language 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y3-Summer": [
+    {
+      "SubjectCode": "ITE P117",
+      "SubjectName": "Practicum 1",
+      "Units": 3,
+      "Semester": "Summer",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y4-S1": [
+    {
+      "SubjectCode": "ITE P104",
+      "SubjectName": "Human Computer Interaction",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P122",
+      "SubjectName": "Information Assurance and Security 2",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P114",
+      "SubjectName": "Capstone Project and Research 1",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P118",
+      "SubjectName": "Practicum 2",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE ELEC 7",
+      "SubjectName": "Web Systems & Technologies",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "GE ELEC 1",
+      "SubjectName": "Living in the IT Era",
+      "Units": 3,
+      "Semester": "1st Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ],
+  "IT-Y4-S2": [
+    {
+      "SubjectCode": "ITE P115",
+      "SubjectName": "Capstone Project and Research 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE P116",
+      "SubjectName": "System Administration and Maintenance",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    },
+    {
+      "SubjectCode": "ITE ELEC 8",
+      "SubjectName": "System Integration and Architecture 2",
+      "Units": 3,
+      "Semester": "2nd Semester",
+      "Grade": 0,
+      "Remarks": ""
+    }
+  ]
+}
